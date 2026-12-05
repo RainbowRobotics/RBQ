@@ -1,0 +1,7 @@
+version:  v1.2609.0-nightly.98fd1ad9
+commit:   98fd1ad974053861d5405db33a09dc16a23ab194
+branch:   develop
+arch:     bin-x86_64
+core:     core-v1.2609.0-1205-u22-x86_64.rbq core-v1.2609.0-1205-u22-aarch64.rbq core-v1.2609.0-1205-u24-x86_64.rbq core-v1.2609.0-1205-u24-aarch64.rbq
+built_at: 2026-12-05T14:39:16Z
+sim_bin:  sim/nightly/47528902786-1/sim-bin-x86_64.tgz 2cb60f4344cff8a70c2911de24906876e62ef60658bd8ba2bf1944c67211c3ef
