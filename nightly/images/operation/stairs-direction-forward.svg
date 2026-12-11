@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs><marker id="dir" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker></defs>
+  <rect x="0" y="0" width="280" height="220" rx="12" fill="#ffffff"/>
+  <circle cx="26" cy="28" r="12" fill="#495057"/><text x="26" y="33.5" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+  <line x1="14" y1="200" x2="40" y2="200" stroke="#495057" stroke-width="2"/>
+  <polygon points="40,200 40,170 76,170 76,140 112,140 112,110 148,110 148,80 250,80 250,200" fill="#e9ecef" stroke="#495057" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="58,120 66,144 52,167" fill="none" stroke="#495057" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="114,74 130,90 118,107" fill="none" stroke="#495057" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="58" y1="120" x2="114" y2="74" stroke="#868e96" stroke-width="15" stroke-linecap="round"/>
+  <circle cx="54" cy="123.5" r="7" fill="#343a40"/>
+  <line x1="99" y1="39" x2="45" y2="84" stroke="#e8590c" stroke-width="3" marker-end="url(#dir)"/>
+</svg>

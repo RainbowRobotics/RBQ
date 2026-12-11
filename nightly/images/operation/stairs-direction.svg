@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs><marker id="dir" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/></marker></defs>
+  <rect x="0" y="0" width="560" height="220" rx="12" fill="#ffffff"/>
+  <line x1="280" y1="18" x2="280" y2="206" stroke="#dee2e6" stroke-width="1"/>
+  <g transform="translate(0 0)">
+    <circle cx="26" cy="28" r="12" fill="#495057"/><text x="26" y="33.5" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+    <line x1="14" y1="200" x2="40" y2="200" stroke="#495057" stroke-width="2"/>
+    <polygon points="40,200 40,170 76,170 76,140 112,140 112,110 148,110 148,80 250,80 250,200" fill="#e9ecef" stroke="#495057" stroke-width="2" stroke-linejoin="round"/>
+    <polyline points="35,128 38,152 58,167" fill="none" stroke="#495057" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="91,82 100,99 126,107" fill="none" stroke="#495057" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="35" y1="128" x2="91" y2="82" stroke="#868e96" stroke-width="15" stroke-linecap="round"/>
+    <circle cx="95" cy="78.5" r="7" fill="#343a40"/>
+    <line x1="22" y1="92" x2="76" y2="47" stroke="#e8590c" stroke-width="3" marker-end="url(#dir)"/>
+  </g>
+  <g transform="translate(280 0)">
+    <circle cx="26" cy="28" r="12" fill="#495057"/><text x="26" y="33.5" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+    <line x1="14" y1="200" x2="40" y2="200" stroke="#495057" stroke-width="2"/>
+    <polygon points="40,200 40,170 76,170 76,140 112,140 112,110 148,110 148,80 250,80 250,200" fill="#e9ecef" stroke="#495057" stroke-width="2" stroke-linejoin="round"/>
+    <polyline points="35,128 38,152 58,167" fill="none" stroke="#495057" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="91,82 100,99 126,107" fill="none" stroke="#495057" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="35" y1="128" x2="91" y2="82" stroke="#868e96" stroke-width="15" stroke-linecap="round"/>
+    <circle cx="95" cy="78.5" r="7" fill="#343a40"/>
+    <line x1="76" y1="47" x2="22" y2="92" stroke="#e8590c" stroke-width="3" marker-end="url(#dir)"/>
+  </g>
+</svg>

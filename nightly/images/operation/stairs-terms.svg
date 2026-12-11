@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="250" rx="12" fill="#ffffff"/>
+  <line x1="300" y1="20" x2="300" y2="236" stroke="#dee2e6" stroke-width="1"/>
+  <line x1="600" y1="20" x2="600" y2="236" stroke="#dee2e6" stroke-width="1"/>
+  <circle cx="28" cy="30" r="13" fill="#495057"/><text x="28" y="36" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+  <line x1="12" y1="230" x2="60" y2="230" stroke="#495057" stroke-width="2"/>
+  <polygon points="60,230 60,175 130,175 130,120 200,120 200,65 272,65 272,230" fill="#e9ecef" stroke="#495057" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="112" y1="175" x2="112" y2="120" stroke="#e8590c" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/><line x1="106" y1="120" x2="130" y2="120" stroke="#e8590c" stroke-width="1" stroke-dasharray="3 3"/><text x="92" y="154" font-size="20" font-weight="700" font-style="italic" fill="#e8590c">h</text>
+  <line x1="130" y1="44" x2="200" y2="44" stroke="#e8590c" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/><line x1="130" y1="38" x2="130" y2="118" stroke="#e8590c" stroke-width="1" stroke-dasharray="3 3"/><line x1="200" y1="38" x2="200" y2="63" stroke="#e8590c" stroke-width="1" stroke-dasharray="3 3"/><text x="158.0" y="36" font-size="20" font-weight="700" font-style="italic" fill="#e8590c">w</text>
+  <circle cx="328" cy="30" r="13" fill="#495057"/><text x="328" y="36" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+  <line x1="312" y1="230" x2="360" y2="230" stroke="#495057" stroke-width="2"/>
+  <polygon points="360,230 360,175 430,175 430,120 500,120 500,65 572,65 572,230" fill="#e9ecef" stroke="#495057" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="344" y="175" width="86" height="10" fill="#ced4da" stroke="#495057" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="414" y="120" width="86" height="10" fill="#ced4da" stroke="#495057" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="484" y="65" width="88" height="10" fill="#ced4da" stroke="#495057" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="396" y1="175" x2="396" y2="120" stroke="#e8590c" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/><line x1="390" y1="120" x2="414" y2="120" stroke="#e8590c" stroke-width="1" stroke-dasharray="3 3"/><text x="376" y="154" font-size="20" font-weight="700" font-style="italic" fill="#e8590c">h</text>
+  <line x1="414" y1="44" x2="484" y2="44" stroke="#e8590c" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/><line x1="414" y1="38" x2="414" y2="118" stroke="#e8590c" stroke-width="1" stroke-dasharray="3 3"/><line x1="484" y1="38" x2="484" y2="63" stroke="#e8590c" stroke-width="1" stroke-dasharray="3 3"/><text x="442.0" y="36" font-size="20" font-weight="700" font-style="italic" fill="#e8590c">w</text>
+  <circle cx="628" cy="30" r="13" fill="#495057"/><text x="628" y="36" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+  <line x1="612" y1="230" x2="660" y2="230" stroke="#495057" stroke-width="2"/>
+  <line x1="652" y1="232" x2="862" y2="67" stroke="#495057" stroke-width="7" stroke-linecap="round" opacity="0.45"/>
+  <rect x="660" y="175" width="84" height="9" fill="#ced4da" stroke="#495057" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="730" y="120" width="84" height="9" fill="#ced4da" stroke="#495057" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="800" y="65" width="84" height="9" fill="#ced4da" stroke="#495057" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="712" y1="175" x2="712" y2="120" stroke="#e8590c" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/><line x1="706" y1="120" x2="730" y2="120" stroke="#e8590c" stroke-width="1" stroke-dasharray="3 3"/><text x="692" y="154" font-size="20" font-weight="700" font-style="italic" fill="#e8590c">h</text>
+  <line x1="730" y1="44" x2="800" y2="44" stroke="#e8590c" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/><line x1="730" y1="38" x2="730" y2="118" stroke="#e8590c" stroke-width="1" stroke-dasharray="3 3"/><line x1="800" y1="38" x2="800" y2="63" stroke="#e8590c" stroke-width="1" stroke-dasharray="3 3"/><text x="758.0" y="36" font-size="20" font-weight="700" font-style="italic" fill="#e8590c">w</text>
+</svg>
