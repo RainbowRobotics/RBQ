@@ -1,0 +1,32 @@
+// External CAN port state (rt/rbq/can/state, 10 Hz).
+// active: the port is open to the user. link_ok: the link came up with the setting below
+// The port is turned on and set up in the operator app (Settings > External CAN port), not over DDS.
+// reject: result of the last setting change - 0 ok / 1 bad value / 2 arm attached / 3 link failed
+// bus_state: 0 active / 1 warning / 2 passive / 3 bus-off. tec, rec: error counters
+// rx, tx: frames since the port was opened. err: error frames. bus_off: bus-off count
+// rx_dropped, tx_dropped: frames lost inside the robot (queue full)
+module rbq_msgs {
+  module msg {
+    module dds_ {
+      @extensibility(FINAL)
+      struct CanState_ {
+        boolean active;
+        boolean link_ok;
+        uint8   reject;
+        uint8   bus_state;
+        uint8   tec;
+        uint8   rec;
+        boolean fd;
+        uint32  bitrate;
+        uint32  dbitrate;
+        uint32  restart_ms;
+        uint32  rx;
+        uint32  tx;
+        uint32  err;
+        uint32  bus_off;
+        uint32  rx_dropped;
+        uint32  tx_dropped;
+      };
+    };
+  };
+};

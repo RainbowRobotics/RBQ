@@ -1,0 +1,7 @@
+# Build context is rbq_sdk/ (run.bash) — send only what the image uses.
+**
+!ros2/src/**
+!cpp/rbq_sdk_cpp/include/**
+ros2/src/**/build/
+ros2/src/**/install/
+ros2/src/**/log/
