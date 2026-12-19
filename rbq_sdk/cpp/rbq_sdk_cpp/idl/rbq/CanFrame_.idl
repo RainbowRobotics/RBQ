@@ -1,0 +1,18 @@
+// One CAN frame on the external CAN port (rt/rbq/can/tx to the bus, rt/rbq/can/rx from the bus). The robot passes
+// the bytes as they are - it does not interpret them.
+// stamp_ns: rx only, robot wall clock (ns) when the frame was read. Ignored on tx.
+// flags: bit0 CAN FD frame / bit1 bit-rate switch (FD only) / bit2 29-bit id
+// data: classic 0-8 bytes, FD 0-8, 12, 16, 20, 24, 32, 48 or 64 bytes
+module rbq_msgs {
+  module msg {
+    module dds_ {
+      @extensibility(FINAL)
+      struct CanFrame_ {
+        uint64              stamp_ns;
+        uint32              id;
+        uint8               flags;
+        sequence<uint8, 64> data;
+      };
+    };
+  };
+};
