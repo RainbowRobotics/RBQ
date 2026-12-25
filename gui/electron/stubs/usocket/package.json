@@ -1,0 +1,7 @@
+{
+  "name": "usocket",
+  "version": "0.0.0-rbq-stub",
+  "description": "Stub — dbus-next tries usocket first and falls back to net for unix:path= buses (the system bus). Replaces the native usocket so its node-gyp → request/tar 6/form-data chain is not in the lock (security alerts, Task Board #592).",
+  "main": "index.js",
+  "license": "MIT"
+}

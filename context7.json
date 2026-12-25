@@ -1,0 +1,11 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "RBQ SDK",
+  "description": "C++, Python and ROS 2 SDK, web API and simulators for the RBQ quadruped robot by Rainbow Robotics",
+  "folders": ["docs", "rbq_sdk", "rbq_simulator"],
+  "excludeFolders": ["docs/software/release-note"],
+  "rules": [
+    "Run new code on the simulator (bash scripts/sim.bash) before a real robot.",
+    "Low-level and joint control examples can make a real robot fall: keep people clear and the E-stop within reach."
+  ]
+}
