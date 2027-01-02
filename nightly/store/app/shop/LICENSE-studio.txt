@@ -1,0 +1,3 @@
+studio.hdr — "Studio Small 09" by Sergej Majboroda, Poly Haven (https://polyhaven.com/a/studio_small_09), 1k HDR.
+License: CC0 1.0 Universal (public domain) — https://polyhaven.com/license
+Used as the environment light of the store 3D preview (gui/src/modules/store/Shop3D.tsx).

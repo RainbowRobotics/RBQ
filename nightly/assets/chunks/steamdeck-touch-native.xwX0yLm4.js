@@ -1,0 +1,1 @@
+const t="/RBQ/nightly/images/gui/steamdeck-touch-menu.png",s="/RBQ/nightly/images/gui/steamdeck-touch-edit-layout.png",i="/RBQ/nightly/images/gui/steamdeck-touch-action-sets.png",a="/RBQ/nightly/images/gui/steamdeck-touch-always-on.png",e="/RBQ/nightly/images/gui/steamdeck-touch-native.png";export{t as _,s as a,i as b,a as c,e as d};

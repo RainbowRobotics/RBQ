@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1100" height="560" rx="16" fill="#ffffff"/>
+
+  <!-- Your side -->
+  <text x="40" y="52" font-size="20" font-weight="700" fill="#111827">Your side</text>
+  <rect x="30" y="72" width="360" height="440" rx="14" fill="#f3f4f6" stroke="#d1d5db"/>
+
+  <rect x="55" y="100" width="310" height="80" rx="10" fill="#ede9fe" stroke="#7c3aed"/>
+  <text x="210" y="133" font-size="18" font-weight="700" fill="#4c1d95" text-anchor="middle">ROS 2 node</text>
+  <text x="210" y="158" font-size="14" fill="#4c1d95" text-anchor="middle">RBQ ROS2 SDK</text>
+
+  <rect x="55" y="200" width="310" height="80" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="210" y="233" font-size="18" font-weight="700" fill="#1e3a8a" text-anchor="middle">C++ / Python program</text>
+  <text x="210" y="258" font-size="14" fill="#1e3a8a" text-anchor="middle">RBQ SDK (C/C++, Python)</text>
+
+  <rect x="55" y="300" width="310" height="80" rx="10" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="210" y="333" font-size="18" font-weight="700" fill="#14532d" text-anchor="middle">Browser · scripts</text>
+  <text x="210" y="358" font-size="14" fill="#14532d" text-anchor="middle">Web UI, REST API</text>
+
+  <rect x="55" y="400" width="310" height="80" rx="10" fill="#fef3c7" stroke="#d97706"/>
+  <text x="210" y="433" font-size="18" font-weight="700" fill="#78350f" text-anchor="middle">RBQ app</text>
+  <text x="210" y="458" font-size="14" fill="#78350f" text-anchor="middle">tablet · PC · Steam Deck</text>
+
+  <!-- Robot -->
+  <text x="730" y="52" font-size="20" font-weight="700" fill="#111827">Robot</text>
+  <rect x="720" y="72" width="350" height="440" rx="14" fill="#ecfeff" stroke="#0891b2"/>
+  <text x="895" y="104" font-size="17" font-weight="700" fill="#155e75" text-anchor="middle">Robot PC</text>
+
+  <rect x="745" y="120" width="300" height="100" rx="10" fill="#ffffff" stroke="#0891b2"/>
+  <text x="895" y="150" font-size="16" font-weight="700" fill="#164e63" text-anchor="middle">Robot interface</text>
+  <text x="895" y="175" font-size="13" fill="#164e63" text-anchor="middle">topics &amp; services (DDS)</text>
+  <text x="895" y="197" font-size="13" fill="#164e63" text-anchor="middle">REST API · web UI · app link</text>
+
+  <rect x="745" y="250" width="300" height="125" rx="10" fill="#ffffff" stroke="#0891b2"/>
+  <text x="895" y="280" font-size="16" font-weight="700" fill="#164e63" text-anchor="middle">Robot software</text>
+  <text x="895" y="305" font-size="13" fill="#164e63" text-anchor="middle">walking &amp; arm control</text>
+  <text x="895" y="327" font-size="13" fill="#164e63" text-anchor="middle">cameras, LiDAR, video</text>
+  <text x="895" y="349" font-size="13" fill="#164e63" text-anchor="middle">safety, logs, updates</text>
+
+  <line x1="895" y1="223" x2="895" y2="247" stroke="#4b5563" stroke-width="2" marker-end="url(#arr)" marker-start="url(#arr)"/>
+
+  <rect x="745" y="405" width="300" height="90" rx="10" fill="#cffafe" stroke="#0891b2"/>
+  <text x="895" y="436" font-size="16" font-weight="700" fill="#164e63" text-anchor="middle">Robot hardware</text>
+  <text x="895" y="461" font-size="13" fill="#164e63" text-anchor="middle">motors, IMU, cameras, LiDAR,</text>
+  <text x="895" y="480" font-size="13" fill="#164e63" text-anchor="middle">battery, payloads</text>
+  <line x1="895" y1="378" x2="895" y2="402" stroke="#4b5563" stroke-width="2" marker-end="url(#arr)" marker-start="url(#arr)"/>
+  <!-- Links -->
+  <text x="545" y="52" font-size="15" fill="#6b7280" text-anchor="middle">Wi-Fi / LAN</text>
+  <line x1="365" y1="140" x2="743" y2="138" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#arr)" marker-start="url(#arr)"/>
+  <line x1="365" y1="240" x2="743" y2="158" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr)" marker-start="url(#arr)"/>
+  <line x1="365" y1="340" x2="743" y2="182" stroke="#16a34a" stroke-width="2.5" marker-end="url(#arr)" marker-start="url(#arr)"/>
+  <line x1="365" y1="440" x2="743" y2="205" stroke="#d97706" stroke-width="2.5" marker-end="url(#arr)" marker-start="url(#arr)"/>
+
+  <text x="395" y="128" font-size="14" fill="#374151">DDS (ROS 2-compatible)</text>
+  <text x="395" y="210" font-size="14" fill="#374151">DDS</text>
+  <text x="410" y="293" font-size="14" fill="#374151">HTTPS</text>
+  <text x="440" y="400" font-size="14" fill="#374151">HTTPS + WebRTC (video)</text>
+</svg>
