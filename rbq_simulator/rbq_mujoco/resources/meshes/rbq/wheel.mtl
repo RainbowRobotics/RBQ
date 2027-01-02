@@ -1,0 +1,9 @@
+# RBQ skin: colours, small parts and soft shading baked into one picture
+newmtl wheel
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.100 0.100 0.100
+Ns 50.0
+d 1.0
+illum 2
+map_Kd wheel_skin.png

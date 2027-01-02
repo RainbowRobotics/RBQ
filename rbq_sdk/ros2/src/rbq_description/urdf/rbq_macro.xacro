@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+
+<robot name="rbq" xmlns:xacro="http://www.ros.org/wiki/xacro">
+    <!-- arm does nothing: there is no arm model. It is still taken so that a model file of your own that passes it loads. -->
+    <xacro:macro name="load_rbq" params="
+    arm:=false
+    tf_prefix">
+
+        <!-- Optional custom includes. -->
+        <xacro:include filename="$(find rbq_description)/urdf/rbq.urdf" />
+    </xacro:macro>
+</robot>
